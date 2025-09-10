@@ -64,7 +64,6 @@ class _ProductScreenState extends State<ProductScreen> {
                   ],
                 ),
               );
-              return null;
             },
           );
         },
